@@ -4,7 +4,7 @@ Although I try to make hydrus's interface simple, some of the things it does are
 Keeping the help up to date is a constant battle. If you discover something really does not match the program, or is otherwise confusing or not well worded, please [let me know](https://hydrusnetwork.github.io/hydrus/help/contact.html).
 
 ## starting out
-* introduction and statement of principle
+* [introduction and statement of principle](introduction)
 * installing, updating and backing up
 * getting started with files
 * getting started with tags
