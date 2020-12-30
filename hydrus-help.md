@@ -5,8 +5,8 @@ Keeping the help up to date is a constant battle. If you discover something real
 
 ## starting out
 * [introduction and statement of principle](introduction)
-* installing, updating and backing up
-* getting started with files
+* [installing, updating and backing up](getting-started-installing)
+* [getting started with files](getting-started-files)
 * getting started with tags
 * getting started with downloading
 * getting started with ratings
