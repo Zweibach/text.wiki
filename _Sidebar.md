@@ -1,12 +1,12 @@
-[Home](../hydrus-help)
+[Home](../wiki/hydrus-help)
 
 Starting out:  
-[Introduction](../introduction)  
-[Getting started installing](../getting-started-installing)  
-[Getting started with files](../getting-started-files)  
-[Getting started with tags](../getting-started-tags)  
-[Getting started with downloading](../getting-started-downloading)  
-[Getting started with ratings](../getting-started-ratings)  
-[Access keys to the public tag repository](../access-keys)
+[Introduction](../wiki/introduction)  
+[Getting started installing](../wiki/getting-started-installing)  
+[Getting started with files](../wiki/getting-started-files)  
+[Getting started with tags](../wiki/getting-started-tags)  
+[Getting started with downloading](../wiki/getting-started-downloading)  
+[Getting started with ratings](../wiki/getting-started-ratings)  
+[Access keys to the public tag repository](../wiki/access-keys)
 
 The next step:
